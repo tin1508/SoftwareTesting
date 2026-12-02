@@ -3,7 +3,7 @@
 ## Thông tin sinh viên
 * **MSSV:** 23110156
 * **Họ tên:** Nguyễn Minh Hoàng
-* **Github:** [https://github.com/tin1508/SoftwareTesting/tree/labs/lab02](https://github.com/tin1508/SoftwareTesting/tree/labs/lab02)
+* **Github:** [https://github.com/tin1508/SoftwareTesting/tree/main/Lab02](https://github.com/tin1508/SoftwareTesting/tree/main/Lab02)
 * **Danh sách REQ:** REQ-02, REQ-03, REQ-04, REQ-12, REQ-16
 
 ## 1. REQUIREMENT-BASED AUTOMATED TESTING

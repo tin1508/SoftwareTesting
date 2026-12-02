@@ -12,3 +12,7 @@ venv/
 .ipynb_checkpoints/
 # environment variables
 .env
+
+# pytest & coverage cache
+.pytest_cache/
+.coverage

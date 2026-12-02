@@ -1,0 +1,20 @@
+...........F.....................................F..F...FF.              [100%]
+=================================== FAILURES ===================================
+/content/stlab03_work/test_functions.py:57: assert 2 == 1
+/content/stlab03_work/test_parking_lot.py:92: assert 2 == 1
+/content/stlab03_work/test_parking_lot.py:115: assert 9000 == 7000
+/content/stlab03_work/test_parking_lot.py:145: assert 5000 == 55000
+/content/stlab03_work/test_parking_lot.py:153: assert 30000 == 80000
+-------- generated xml file: /content/stlab03_work/reports/v1/junit.xml --------
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Coverage JSON written to file reports/v1/coverage.json
+- Generated html report: file:///content/stlab03_work/reports/v1/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_functions.py::TestReq02ParkedHours::test_edge_rounding_and_minimum_hours[t_out1-1]
+FAILED test_parking_lot.py::TestReq09AlreadyInside::test_negative_already_inside_keeps_occupied_and_time
+FAILED test_parking_lot.py::TestReq10CheckOut::test_positive_check_out_accumulates_revenue
+FAILED test_parking_lot.py::TestReq12LostTicket::test_positive_lost_ticket_adds_surcharge_to_fee_and_revenue
+FAILED test_parking_lot.py::TestReq12LostTicket::test_edge_lost_ticket_added_above_fee_cap
+5 failed, 54 passed in 0.30s
